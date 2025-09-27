@@ -1,0 +1,125 @@
+.tasa-orbiter-font {
+    font-family: "TASA Orbiter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.story-script-regular {
+    font-family: "Story Script", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.bitcount-grid-double-ink-font {
+    font-family: "Bitcount Grid Double Ink", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        "CRSV" 0.5,
+        "ELSH" 0,
+        "ELXP" 0,
+        "SZP1" 0,
+        "SZP2" 0,
+        "XPN1" 0,
+        "XPN2" 0,
+        "YPN1" 0,
+        "YPN2" 0;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background-color: black;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 230px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+p {
+    width: 60%;
+    text-align: center;
+    white-space: normal;
+    /* allow wrapping */
+    overflow-wrap: break-word;
+    /* break long words if needed */
+}
+
+.startGame {
+    margin-top: 60px;
+    animation: blink 0.75s steps(1, end) infinite;
+    border: solid;
+    border-radius: 10px;
+    text-decoration: none;
+    height: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px;
+}
+
+.startGame:hover {
+    color: rgb(255, 255, 173);
+    opacity: 1;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+
+    100% {
+        opacity: 0.3;
+    }
+}
+
+#guess {
+    background-color: black;
+    border: solid;
+    border-radius: 10px;
+    border-color: rgb(255, 255, 173);
+    height: 50px;
+    color: rgb(255, 255, 173);
+    font-size: 20px;
+    width: 100px;
+    text-align: center;
+    display: block;
+}
+
+#makeGuess {
+    background-color: black;
+    border: solid;
+    color: rgb(255, 255, 173);
+    font-size: 14px;
+    border-radius: 5px;
+    padding: 5px;
+    display: block;
+}
+
+#reset,
+#back {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+    border: solid;
+    color: rgb(255, 255, 173);
+    font-size: 14px;
+    border-radius: 5px;
+    padding: 5px;
+    display: none;
+    text-decoration: none;
+}

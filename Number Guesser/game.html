@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+    <title>Number Guessr</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&family=Story+Script&family=TASA+Orbiter:wght@400..800&display=swap" rel="stylesheet">
+</head>
+<body class="tasa-orbiter-font story-script-regular bitcount-grid-double-ink-font">
+    <div class="container">
+        <h2 id="attemptDisplay"></h2>
+        <p id="responseToGuess"></p>
+        <a id="back" href="index.html">Back To Title Screen</a>
+        <button id="reset" onclick="reset()">Play Again</button>
+        <input id="guess">
+        <button id="makeGuess" onclick="testGuess()">Guess</button>
+    </div>
+</body>
+</html>
